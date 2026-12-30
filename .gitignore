@@ -1,0 +1,34 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# Next.js build output
+/.next/
+/out/
+/build
+
+# Environment secrets (allow placeholder .env.example to remain tracked)
+.env
+.env.*
+!.env.example
+
+# Test & coverage output
+/coverage
+
+# Exports & customer data (never commit)
+*.csv
+*.xlsx
+*.tsv
+
+# Logs & runtime
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+.vercel
+*.tsbuildinfo
+next-env.d.ts
+
+# OS files
+.DS_Store
+*.pem
